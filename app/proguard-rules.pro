@@ -1,0 +1,6 @@
+-keep class com.localredirector.IptablesManager { *; }
+-keep class kotlinx.serialization.** { *; }
+-keep @kotlinx.serialization.Serializable class * { *; }
+-keep class com.localredirector.model.** { *; }
+-keep class kotlinx.coroutines.** { *; }
+-keep class okhttp3.** { *; }
